@@ -1,0 +1,7 @@
+# Основные библиотеки
+cryptography>=41.0.0
+pyperclip>=1.8.2
+
+# Для теастов
+pytest>=7.4.0
+pytest-cov>=4.1.0
